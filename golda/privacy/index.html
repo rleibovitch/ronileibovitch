@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy policy — Golda Alert</title>
+    <meta
+      name="description"
+      content="Golda Alert privacy policy. Detection and counts stay on your device. No accounts, no remote code, no sale of browsing data."
+    />
+    <link rel="canonical" href="https://ronileibovitch.com/golda/privacy" />
+    <link rel="icon" href="/images/golda-icon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:ital,wght@0,400;0,500&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles/golda.css" />
+  </head>
+  <body>
+    <nav class="site-bar">
+      <a href="/"><strong>Roni Leibovitch</strong></a>
+      <a href="/golda/">Golda</a>
+    </nav>
+
+    <main class="wrap">
+      <header class="doc-header">
+        <h1>Golda Alert privacy policy</h1>
+        <p>
+          Golda alerts you how much antisemitic content you consume. Detection and counts stay on your device.
+        </p>
+      </header>
+
+      <p class="updated">Last updated: 2 September 2026</p>
+
+      <p>
+        Golda Alert (“Golda,” “the extension”) is a Chrome/Brave browser extension by Roni Leibovitch. It does not
+        create accounts, and it does not run a server that receives your browsing data or your tally.
+      </p>
+
+      <h2>Single purpose</h2>
+      <p>
+        Golda’s only purpose is to detect antisemitic tropes, slurs, and known personalities in the web pages you have
+        open, alert you on the page, and keep a local count of those encounters so you can see how much of that content
+        you are exposed to. It does not block sites, rewrite pages, inject ads, or provide unrelated browsing tools.
+      </p>
+
+      <h2>What Golda does on the page</h2>
+      <p>
+        When Golda is on duty, a content script may read text that is already on the web page you have open (for example
+        post text and names). That scan happens in your browser. Matching uses on-device detectors for tropes, slurs,
+        and known personalities you have enabled. Watchdog, Holocaust education, and encyclopedia sites that inform
+        about antisemitism (for example stopantisemitism.org) are skipped so reporting is not counted as an incident.
+      </p>
+      <p>
+        Golda does not upload page contents to us. The only network request the overlay makes is loading its own
+        stylesheet from the extension package.
+      </p>
+
+      <h2>What is stored, and where</h2>
+      <p>
+        Counts and settings are saved with Chrome’s <code>storage.local</code> API on the browser profile that installed
+        Golda. That store is local to that profile on that device. It is not synced to a Golda cloud, a Golda account,
+        or this website.
+      </p>
+      <p>Local data may include:</p>
+      <ul>
+        <li>Your on/off settings (duty, tropes, personalities).</li>
+        <li>
+          Today’s incident count (shown on Golda’s placard and the toolbar badge) and the calendar date used to reset
+          that daily count.
+        </li>
+        <li>An all-time alert count shown in the popup.</li>
+        <li>Keys that mark which posts or pages were already counted today, so the same item is not tallied twice.</li>
+        <li>
+          A short experience log (up to 50 entries) with time, what matched, and the page title and URL of that
+          encounter.
+        </li>
+      </ul>
+      <p>
+        Each Chrome or Brave profile has its own tally. Two people, or two profiles on the same computer, do not share a
+        count.
+      </p>
+
+      <h2>Permissions</h2>
+      <p>
+        Each permission is used only for the single purpose above. None of them are used to send page contents or your
+        tally to a remote server.
+      </p>
+      <ul>
+        <li>
+          <strong>storage</strong> — to save on-device settings (on/off, which detectors are enabled), today’s incident
+          count, the all-time count, keys that prevent double-counting the same post, and a short experience log (time,
+          what matched, page title, URL). This data stays in <code>chrome.storage.local</code> on the browser profile
+          that installed Golda. It is not synced to us.
+        </li>
+        <li>
+          <strong>activeTab</strong> — used only when you click <strong>Summon Golda</strong> in the popup. That sends a
+          test ping to the tab you are looking at so you can confirm Golda still appears. It is not used to read other
+          tabs in the background.
+        </li>
+        <li>
+          <strong>Host access (http and https pages)</strong> — Golda must run on ordinary websites (for example a news
+          site or X/Twitter) because that is where antisemitic language appears. A content script reads text already
+          shown on the page, matches it against on-device detectors, and may show the Golda overlay. Host access is not
+          used to inject third-party scripts or to upload the page.
+        </li>
+      </ul>
+
+      <h2>Remote code</h2>
+      <p>
+        Golda does not execute remote code. All JavaScript ships inside the extension package. The overlay loads its
+        stylesheet and Golda image from that same package (Chrome’s extension URL), not from a CDN or other website.
+        There is no eval of downloaded scripts, no remotely hosted workers, and no third-party analytics tags.
+      </p>
+
+      <h2>Data use</h2>
+      <p>
+        Website text is read locally in order to detect antisemitic language. Page titles and URLs of flagged encounters
+        may be stored locally in the experience log. That information is not transmitted off the device, not sold, not
+        used for advertising, and not used to determine creditworthiness. Golda does not collect personally identifiable
+        information, health or financial information, authentication secrets, or a full browsing history.
+      </p>
+      <p>We certify that:</p>
+      <ul>
+        <li>User data is not sold to third parties.</li>
+        <li>User data is not used or transferred for purposes unrelated to Golda’s single purpose.</li>
+        <li>User data is not used or transferred to determine creditworthiness or for lending purposes.</li>
+      </ul>
+
+      <h2>What we do not do</h2>
+      <ul>
+        <li>No sign-in, email, or user ID.</li>
+        <li>No advertising networks or third-party analytics in the extension.</li>
+        <li>No sale of browsing data or counts.</li>
+        <li>
+          No hosting of a per-person antisemitism score on our servers — because there is no such server in this
+          product.
+        </li>
+      </ul>
+
+      <h2>How to clear data</h2>
+      <p>
+        Removing Golda Alert from Chrome or Brave deletes the extension’s local storage, including counts and the
+        experience log. You can also clear site and extension data from your browser’s settings.
+      </p>
+
+      <h2>Children</h2>
+      <p>Golda Alert is not directed at children under 13. Do not use it to collect information from children.</p>
+
+      <h2>Changes</h2>
+      <p>
+        If this policy changes in a material way, we will update this page and the “Last updated” date. Continued use
+        after an update means you are using Golda under the revised policy.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy or the extension: write to Roni Leibovitch via
+        <a href="https://ronileibovitch.com">ronileibovitch.com</a>
+        or the contact email on the Chrome Web Store listing.
+      </p>
+      <p>
+        Homepage:
+        <a href="https://ronileibovitch.com/golda/">https://ronileibovitch.com/golda/</a>
+      </p>
+
+      <p class="page-foot">
+        Chrome Web Store listing URL for this policy:
+        <a href="https://ronileibovitch.com/golda/privacy">https://ronileibovitch.com/golda/privacy</a>
+      </p>
+    </main>
+  </body>
+</html>

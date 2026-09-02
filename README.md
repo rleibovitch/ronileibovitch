@@ -17,7 +17,8 @@ Inspired by [Real Life Magazine](https://reallifemag.com/) — spatial navigatio
 - Bio — "My technology attempts to save attention..."
 - Gallery — [Sauntering Along Michigan Nature Trails](https://500px.com/p/leibovitch/galleries/sauntering-along-michigan-nature-trails)
 - Writing — [Am I Talking Now?](https://amitalkingnow.substack.com/) on Substack
-- Apps — Tick Talk & Quiet Bench
+- Apps — [Golda Antisemitism Detection](/golda/)
+- Golda — public homepage and privacy policy at `/golda/` and `/golda/privacy`
 - Portfolio scatter
 
 ## Development

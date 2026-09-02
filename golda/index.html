@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Golda Alert — Roni Leibovitch</title>
+    <meta
+      name="description"
+      content="Golda has moral clarity on antisemitism and Zionism. She alerts you to harmful content in your feed. A Chrome and Brave extension by Roni Leibovitch."
+    />
+    <link rel="canonical" href="https://ronileibovitch.com/golda/" />
+    <link rel="icon" href="/images/golda-icon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:ital,wght@0,400;0,500&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles/golda.css" />
+  </head>
+  <body>
+    <nav class="site-bar">
+      <a href="/"><strong>Roni Leibovitch</strong></a>
+      <a href="/golda/privacy">Privacy</a>
+    </nav>
+
+    <div class="wrap">
+      <header class="hero">
+        <img src="/images/golda.jpg" width="140" height="180" alt="Golda, a Funko-style figure holding a blank sign" />
+        <div>
+          <h1>Golda <span>Alert</span></h1>
+          <p class="lede">
+            Golda has moral clarity on antisemitism and Zionism. She alerts you to harmful content in your feed.
+          </p>
+        </div>
+      </header>
+
+      <div class="actions">
+        <a class="btn" href="/golda/privacy">Privacy policy</a>
+        <a class="btn btn--ghost" href="/">Back to ronileibovitch.com</a>
+      </div>
+
+      <h2>What she does</h2>
+      <p>
+        As you browse, Golda watches for antisemitic tropes, slurs, and known personalities in the pages you open. When
+        something ugly shows up, she steps in so you can see it — and see how often it is happening.
+      </p>
+      <p>
+        The point is not to scare you. It is to make the load visible. Harmful content is easy to scroll past and still
+        take in. Golda helps you notice how much of it you are consuming or being exposed to, so you can keep a
+        healthier relationship with what you read online.
+      </p>
+      <p>
+        Click Golda to read what she spotted and why it was flagged. A daily count stays on her sign and in the toolbar.
+        Detection and counts stay on your device. Golda does not upload your feed, and she does not run remote code.
+      </p>
+
+      <h2>Who it is for</h2>
+      <p>
+        Anyone who wants a clear, local tally of antisemitic language in ordinary browsing — news, social feeds, and the
+        rest of the open web. Watchdog and education sites that report on antisemitism are skipped so reporting is not
+        counted as an incident.
+      </p>
+
+      <h2>Privacy</h2>
+      <p>
+        Detection and counts stay on your device. Golda does not create accounts and does not send your feed to a
+        server. Read the
+        <a href="/golda/privacy">privacy policy</a>.
+      </p>
+
+      <p class="page-foot">
+        Golda Alert is a Chrome and Brave extension by Roni Leibovitch. © <span id="year"></span>
+      </p>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
