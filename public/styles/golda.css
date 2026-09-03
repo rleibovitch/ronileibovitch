@@ -70,6 +70,12 @@ a:focus-visible {
   letter-spacing: -0.03em;
 }
 
+.site-bar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+}
+
 .wrap {
   width: min(42rem, calc(100% - 2rem));
   margin: 2rem auto 5rem;
@@ -148,6 +154,67 @@ h2 {
   font-size: 1.15rem;
   letter-spacing: -0.02em;
   margin: 2rem 0 0.6rem;
+}
+
+h3 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.45rem;
+  line-height: 1.2;
+}
+
+.demo {
+  margin: 2.5rem 0 2rem;
+  scroll-margin-top: 1.25rem;
+}
+
+.demo-card {
+  margin: 1.5rem 0 0;
+  padding: 1.15rem 0 0;
+  border-top: 1px solid #d8d2c6;
+}
+
+.demo-kicker {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin: 0 0 0.35rem;
+}
+
+.demo-shot {
+  margin: 0.85rem 0 0;
+}
+
+.demo-shot a {
+  display: block;
+  background: #000;
+  border: var(--border);
+  box-shadow: var(--shadow);
+}
+
+.demo-shot a:hover,
+.demo-shot a:focus-visible {
+  color: inherit;
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 var(--black);
+}
+
+.demo-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.demo-shot figcaption {
+  font-family: var(--font-ui);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--muted);
+  margin: 0.65rem 0 0;
 }
 
 p,
