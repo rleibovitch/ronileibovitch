@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <meta name="description" content="The page you seek is offline." />
+  <title>404 — The page you seek is offline. | Roni Leibovitch</title>
+  <link rel="canonical" href="https://ronileibovitch.com/404" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles/404.css" />
+</head>
+<body>
+  <a href="#lost" class="skip-link">Skip to content</a>
+
+  <nav class="site-bar" aria-label="Site">
+    <a href="/"><strong>Roni Leibovitch</strong></a>
+    <span class="site-bar-status" aria-hidden="true">
+      <span class="status-dot"></span>
+      signal lost
+    </span>
+  </nav>
+
+  <main id="lost" class="lost-canvas" tabindex="-1">
+    <div class="story-fragments-layer" aria-hidden="true">
+      <span class="float-fragment float-1">not here</span>
+      <span class="float-fragment float-2">empty zone</span>
+      <span class="float-fragment float-3">offline</span>
+      <span class="float-fragment float-4">wander back</span>
+      <span class="float-fragment float-5">no trail</span>
+      <span class="float-fragment float-6">coordinate —</span>
+    </div>
+
+    <article class="lost-zone">
+      <div class="zone-marker" aria-hidden="true">00</div>
+
+      <p class="lost-kicker">
+        <span class="lost-badge">Zone 00</span>
+        <span class="lost-sep">·</span>
+        <span>this coordinate is empty</span>
+      </p>
+
+      <div class="lost-code" aria-hidden="true">
+        <span class="lost-digit">4</span>
+        <span class="lost-node" id="lost-node">
+          <span class="lost-node-ring"></span>
+          <span class="lost-node-slash"></span>
+        </span>
+        <span class="lost-digit">4</span>
+      </div>
+      <p class="visually-hidden">Error 404</p>
+
+      <h1 class="lost-copy">
+        <span class="lost-word">The</span>
+        <span class="lost-word">page</span>
+        <span class="lost-word">you</span>
+        <span class="lost-word">seek</span>
+        <span class="lost-word">is</span>
+        <span class="lost-word lost-word--offline">offline.</span>
+      </h1>
+
+      <p class="lost-note">
+        You have wandered off the canvas.<br />
+        There is no zone here. The trail ends.
+      </p>
+
+      <a href="/" class="brutal-link">Return to origin →</a>
+
+      <div class="lost-compass" aria-hidden="true">
+        <span class="compass-arm compass-n">↑</span>
+        <span class="compass-arm compass-e">→</span>
+        <span class="compass-arm compass-s">↓</span>
+        <span class="compass-arm compass-w">←</span>
+        <span class="compass-center">?</span>
+      </div>
+    </article>
+
+    <svg class="lost-constellation" viewBox="0 0 280 80" aria-hidden="true">
+      <line class="constellation-line" x1="20" y1="40" x2="70" y2="22" />
+      <line class="constellation-line" x1="70" y1="22" x2="120" y2="48" />
+      <line class="constellation-line constellation-line--broken" x1="120" y1="48" x2="170" y2="18" />
+      <line class="constellation-line constellation-line--ghost" x1="170" y1="18" x2="220" y2="44" />
+      <line class="constellation-line" x1="220" y1="44" x2="260" y2="28" />
+      <circle class="constellation-node" cx="20" cy="40" r="5" />
+      <circle class="constellation-node" cx="70" cy="22" r="5" />
+      <circle class="constellation-node" cx="120" cy="48" r="5" />
+      <circle class="constellation-node constellation-node--missing" cx="170" cy="18" r="7" />
+      <circle class="constellation-node" cx="220" cy="44" r="5" />
+      <circle class="constellation-node" cx="260" cy="28" r="5" />
+    </svg>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Roni Leibovitch</p>
+    <p class="footer-note">Wander freely. No tracking. No rush.</p>
+  </footer>
+
+  <script type="module" src="/scripts/404.js"></script>
+</body>
+</html>
