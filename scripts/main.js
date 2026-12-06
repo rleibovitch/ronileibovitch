@@ -384,9 +384,10 @@ function setupZoneFocus() {
 
 /* ─── Connector lines between zones ─── */
 function setupConnectors() {
-  const zones = ['zone-origin', 'zone-bio', 'zone-gallery', 'zone-writing', 'zone-apps', 'zone-art'];
+  const zones = ['zone-origin', 'zone-bio', 'zone-gallery', 'zone-writing', 'zone-apps', 'zone-art', 'zone-hebrew'];
   const pairs = [
     [0, 1], [0, 2], [1, 3], [2, 4], [3, 4], [4, 5], [2, 3],
+    [1, 6], [6, 3],
   ];
 
   pairs.forEach(([a, b]) => {
@@ -470,7 +471,7 @@ function highlightZone(zoneId) {
 
 /* ─── Keyboard navigation ─── */
 function setupKeyboardNav() {
-  const zoneOrder = ['zone-origin', 'zone-bio', 'zone-gallery', 'zone-writing', 'zone-apps', 'zone-art'];
+  const zoneOrder = ['zone-origin', 'zone-bio', 'zone-hebrew', 'zone-gallery', 'zone-writing', 'zone-apps', 'zone-art'];
 
   document.addEventListener('keydown', (e) => {
     if (e.target.matches('input, textarea, [contenteditable]')) return;
@@ -510,7 +511,7 @@ function setupKeyboardNav() {
 
 /* ─── Art piece navigation ─── */
 document.querySelectorAll('.art-piece').forEach((piece, i) => {
-  const targets = ['zone-gallery', 'zone-writing', 'zone-apps', 'zone-art'];
+  const targets = ['zone-gallery', 'zone-writing', 'zone-apps', 'zone-art', 'zone-hebrew'];
   piece.addEventListener('click', () => {
     if (targets[i]) centerOnZone(targets[i]);
   });

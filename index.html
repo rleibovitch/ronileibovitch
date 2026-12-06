@@ -3,11 +3,84 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Roni Leibovitch — author, artist, photographer, and creative technologist. My technology attempts to save attention, and my art attempts to contain it." />
-  <title>Roni Leibovitch</title>
+  <meta name="description" content="Roni Leibovitch, author and illustrator of Happy Hebrew: Exploring the characteristics within your characters. Happy Aleph opens the book." />
+  <title>Roni Leibovitch — Author and Illustrator</title>
+  <link rel="canonical" href="https://ronileibovitch.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ronileibovitch.com/" />
+  <meta property="og:title" content="Roni Leibovitch — Author and Illustrator" />
+  <meta property="og:description" content="Author and illustrator Roni Leibovitch. Happy Hebrew explores the characteristics within your characters. Happy Aleph opens the book." />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Roni Leibovitch — Author and Illustrator" />
+  <meta name="twitter:description" content="Author and illustrator Roni Leibovitch. Happy Hebrew explores the characteristics within your characters. Happy Aleph opens the book." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://ronileibovitch.com/#page",
+        "url": "https://ronileibovitch.com/",
+        "name": "Roni Leibovitch — Author and Illustrator",
+        "mainEntity": { "@id": "https://ronileibovitch.com/#roni-leibovitch" },
+        "mentions": [
+          { "@id": "https://ronileibovitch.com/#happy-hebrew" },
+          { "@id": "https://ronileibovitch.com/#happy-hebrew-lab" }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://ronileibovitch.com/#roni-leibovitch",
+        "name": "Roni Leibovitch",
+        "url": "https://ronileibovitch.com/",
+        "jobTitle": ["Author", "Illustrator", "Artist", "Photographer", "Creative Technologist"],
+        "description": "Author and illustrator of Happy Hebrew. Artist, photographer, and creative technologist.",
+        "sameAs": [
+          "https://www.happyhebrew.co/",
+          "https://amitalkingnow.substack.com/",
+          "https://500px.com/p/leibovitch"
+        ]
+      },
+      {
+        "@type": "Book",
+        "@id": "https://ronileibovitch.com/#happy-hebrew",
+        "name": "Happy Hebrew: Exploring the characteristics within your characters",
+        "alternateName": "Happy Hebrew",
+        "author": { "@id": "https://ronileibovitch.com/#roni-leibovitch" },
+        "illustrator": { "@id": "https://ronileibovitch.com/#roni-leibovitch" },
+        "isbn": "9798148099666",
+        "bookFormat": "https://schema.org/Paperback",
+        "inLanguage": "en",
+        "datePublished": "2026-12-02",
+        "numberOfPages": 28,
+        "publisher": {
+          "@type": "Organization",
+          "name": "Independently published"
+        },
+        "url": "https://www.amazon.com/Happy-Hebrew-Exploring-characteristics-characters/dp/B0HTWYCXR6/ref=ronileibovitch.com",
+        "description": "Each Hebrew letter illustrated by Roni Leibovitch turns ancient script into a colorful celebration of life. Happy Aleph opens the book.",
+        "character": {
+          "@type": "Person",
+          "name": "Happy Aleph",
+          "description": "The first Hebrew letter, Aleph, illustrated by Roni Leibovitch in Happy Hebrew."
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://ronileibovitch.com/#happy-hebrew-lab",
+        "name": "Happy Hebrew Lab",
+        "url": "https://www.happyhebrew.co/lab",
+        "applicationCategory": "DesignApplication",
+        "creator": { "@id": "https://ronileibovitch.com/#roni-leibovitch" },
+        "description": "Pick a Hebrew letter, draw on it, and print it to color by hand."
+      }
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Rubik:wght@700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles/main.css" />
 </head>
 <body>
@@ -39,6 +112,7 @@
     <ul class="nav-nodes" id="nav-nodes" hidden>
       <li><button type="button" data-target="zone-origin" class="nav-node nav-node--coral">Origin</button></li>
       <li><button type="button" data-target="zone-bio" class="nav-node nav-node--teal">Bio</button></li>
+      <li><button type="button" data-target="zone-hebrew" class="nav-node nav-node--yellow">Happy Hebrew</button></li>
       <li><button type="button" data-target="zone-gallery" class="nav-node nav-node--yellow">Trails</button></li>
       <li><button type="button" data-target="zone-writing" class="nav-node nav-node--navy">Writing</button></li>
       <li><button type="button" data-target="zone-apps" class="nav-node nav-node--coral">Apps</button></li>
@@ -60,6 +134,8 @@
             </h1>
             <p class="kinetic-subtitle async-reveal" data-delay="800">
               <span class="role-tag">author</span>
+              <span class="role-sep">·</span>
+              <span class="role-tag">illustrator</span>
               <span class="role-sep">·</span>
               <span class="role-tag">artist</span>
               <span class="role-sep">·</span>
@@ -96,9 +172,54 @@
             <footer class="quote-attrib async-reveal" data-delay="1200">— Roni Leibovitch</footer>
           </blockquote>
           <p class="bio-body async-reveal" data-delay="1800">
-            Roni is a multi-disciplinary artist, author, and creative technologist
+            Roni is a multi-disciplinary artist, author, illustrator, and creative technologist
             working at the intersection of attention, nature, and code.
+            He wrote and illustrated
+            <button type="button" class="text-jump" data-target="zone-hebrew">Happy Hebrew</button>,
+            opened by Happy Aleph.
           </p>
+        </section>
+
+        <!-- HAPPY HEBREW — book in the open canvas, lab sheet slipped out -->
+        <section class="zone zone-hebrew" id="zone-hebrew" data-zone="hebrew" aria-labelledby="happy-hebrew-title">
+          <div class="zone-marker" aria-hidden="true">07</div>
+          <article class="book-card">
+            <div class="book-cover">
+              <p class="book-aleph" lang="he" aria-hidden="true">א</p>
+              <div class="book-cover-copy">
+                <p class="book-kicker async-reveal" data-delay="0">Happy Aleph</p>
+                <h2 class="book-title" id="happy-hebrew-title">Happy Hebrew</h2>
+                <p class="book-subtitle">Exploring the characteristics within your characters</p>
+              </div>
+            </div>
+            <p class="book-byline">
+              <span class="book-byline-role">Author and illustrator</span>
+              <span class="book-byline-name">Roni Leibovitch</span>
+            </p>
+            <p class="book-blurb async-reveal" data-delay="400">
+              Each Hebrew letter is drawn as its own small celebration — vivid, playful, and full of the life inside the character. Happy Aleph opens the book.
+            </p>
+            <p class="book-meta">Square paperback · ISBN 979-8148099666</p>
+            <a
+              class="brutal-link brutal-link--large"
+              href="https://www.amazon.com/Happy-Hebrew-Exploring-characteristics-characters/dp/B0HTWYCXR6/ref=ronileibovitch.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Happy Hebrew on Amazon →
+            </a>
+          </article>
+          <a
+            class="lab-slip"
+            href="https://www.happyhebrew.co/lab"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="lab-slip-mark" lang="he" aria-hidden="true">א</span>
+            <span class="lab-slip-kicker">A sheet slipped out</span>
+            <span class="lab-slip-title">Happy Hebrew Lab</span>
+            <span class="lab-slip-note">Draw on a letter, print it, and color it by hand.</span>
+          </a>
         </section>
 
         <!-- GALLERY ZONE -->
@@ -244,6 +365,10 @@
               <span class="art-label">Art</span>
               <span class="art-title">Attention containers</span>
             </li>
+            <li class="art-piece art-piece--5 async-reveal" data-delay="1100">
+              <span class="art-label">Book</span>
+              <span class="art-title">Happy Hebrew</span>
+            </li>
           </ul>
         </section>
 
@@ -255,6 +380,7 @@
           <span class="float-fragment float-4">listen</span>
           <span class="float-fragment float-5">pause</span>
           <span class="float-fragment float-6">wild edges</span>
+          <span class="float-fragment float-7">happy aleph</span>
         </div>
 
         <!-- Connector lines between zones (visual map) -->
@@ -275,6 +401,7 @@
     <ul class="minimap-dots" role="list">
       <li><button type="button" class="minimap-dot" data-target="zone-origin" aria-label="Go to origin"></button></li>
       <li><button type="button" class="minimap-dot" data-target="zone-bio" aria-label="Go to bio"></button></li>
+      <li><button type="button" class="minimap-dot" data-target="zone-hebrew" aria-label="Go to Happy Hebrew"></button></li>
       <li><button type="button" class="minimap-dot" data-target="zone-gallery" aria-label="Go to gallery"></button></li>
       <li><button type="button" class="minimap-dot" data-target="zone-writing" aria-label="Go to writing"></button></li>
       <li><button type="button" class="minimap-dot" data-target="zone-apps" aria-label="Go to apps"></button></li>

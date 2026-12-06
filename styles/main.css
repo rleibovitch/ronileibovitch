@@ -329,6 +329,16 @@ body.is-dragging {
   transform: rotate(-1deg);
 }
 
+/* Open canvas to the right of the bio — the book sits where the saunter runs out of zones */
+.zone-hebrew {
+  top: 130px;
+  left: 1780px;
+  width: 500px;
+  padding-right: 2.25rem;
+  padding-bottom: 1rem;
+  transform: rotate(1.5deg);
+}
+
 /* ═══ KINETIC TYPOGRAPHY ═══ */
 .kinetic-header {
   margin-bottom: 2rem;
@@ -812,7 +822,7 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
 .art-scatter {
   list-style: none;
   position: relative;
-  min-height: 300px;
+  min-height: 420px;
 }
 
 .art-piece {
@@ -834,6 +844,7 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
 .art-piece--2 { top: 20px; right: 0; transform: rotate(3deg); background: var(--teal); }
 .art-piece--3 { bottom: 80px; left: 40px; transform: rotate(2deg); }
 .art-piece--4 { bottom: 20px; right: 20px; transform: rotate(-2deg); background: var(--coral); color: var(--white); }
+.art-piece--5 { top: 158px; left: 108px; transform: rotate(6deg); background: var(--yellow); z-index: 3; }
 
 .art-label {
   display: block;
@@ -874,6 +885,7 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
 .float-4 { top: 30%; left: 80%; animation-delay: -11s; color: var(--teal); opacity: 0.15; }
 .float-5 { top: 80%; left: 45%; animation-delay: -5s; }
 .float-6 { top: 50%; left: 35%; animation-delay: -14s; color: var(--yellow); opacity: 0.2; }
+.float-7 { top: 7%; left: 78%; animation-delay: -9s; color: var(--navy); opacity: 0.16; }
 
 @keyframes floatDrift {
   0%, 100% { transform: translate(0, 0) rotate(0deg); }
@@ -928,6 +940,178 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
 
 .writing-card .brutal-link--large {
   margin-top: 0.5rem;
+}
+
+/* ═══ HAPPY HEBREW — square paperback + slipped lab sheet ═══ */
+.book-card {
+  background: var(--yellow);
+  color: var(--navy);
+  border: var(--border-thick);
+  padding: 1.35rem 1.4rem 1.5rem;
+  box-shadow: 10px 10px 0 var(--navy);
+  position: relative;
+  z-index: 1;
+}
+
+.book-cover {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.book-aleph {
+  flex: 0 0 auto;
+  font-family: "Rubik", "Arial Hebrew", sans-serif;
+  font-size: 5.25rem;
+  font-weight: 700;
+  line-height: 1;
+  margin: 0;
+  color: var(--navy);
+}
+
+.book-cover-copy {
+  min-width: 0;
+  padding-bottom: 0.2rem;
+}
+
+.book-kicker {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.book-title {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  margin: 0.15rem 0 0.4rem;
+}
+
+.book-subtitle {
+  font-size: 0.78rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.book-byline {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin-bottom: 1rem;
+  padding-top: 0.75rem;
+  border-top: 3px solid var(--navy);
+}
+
+.book-byline-role {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.book-byline-name {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+
+.book-blurb {
+  font-size: 0.8rem;
+  line-height: 1.55;
+  margin-bottom: 0.85rem;
+  max-width: 36ch;
+}
+
+.book-meta {
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 1.1rem;
+  opacity: 0.8;
+}
+
+.book-card .brutal-link--large {
+  background: var(--navy);
+  color: var(--yellow);
+  border-color: var(--navy);
+}
+
+.book-card .brutal-link--large:hover,
+.book-card .brutal-link--large:focus-visible {
+  box-shadow: 4px 4px 0 var(--coral);
+}
+
+.lab-slip {
+  display: block;
+  width: 230px;
+  margin: -0.55rem 0 0 auto;
+  padding: 0.85rem 0.95rem 1rem;
+  background: var(--white);
+  color: var(--navy);
+  border: var(--border);
+  box-shadow: 5px 5px 0 var(--teal);
+  text-decoration: none;
+  transform: rotate(6deg);
+  position: relative;
+  z-index: 2;
+  transition: transform var(--duration-fast), box-shadow var(--duration-fast);
+}
+
+.lab-slip:hover,
+.lab-slip:focus-visible {
+  transform: rotate(1deg) translate(-2px, -2px);
+  box-shadow: 7px 7px 0 var(--teal);
+  outline: none;
+}
+
+.lab-slip-mark {
+  display: block;
+  font-family: "Rubik", "Arial Hebrew", sans-serif;
+  font-size: 2rem;
+  line-height: 1;
+  margin-bottom: 0.2rem;
+}
+
+.lab-slip-kicker {
+  display: block;
+  font-size: 0.65rem;
+  font-style: italic;
+  opacity: 0.7;
+  margin-bottom: 0.25rem;
+}
+
+.lab-slip-title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.lab-slip-note {
+  display: block;
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+.text-jump {
+  display: inline;
+  padding: 0 0.2rem;
+  border: none;
+  border-bottom: 2px solid var(--black);
+  background: var(--yellow);
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.text-jump:hover,
+.text-jump:focus-visible {
+  background: var(--coral);
+  color: var(--white);
+  outline: none;
 }
 
 /* ═══ ASYNC REVEAL ═══ */
@@ -1031,6 +1215,7 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
   .zone-writing { left: 800px; width: 400px; }
   .zone-apps { left: 720px; width: 500px; }
   .zone-art { left: 1200px; width: 360px; }
+  .zone-hebrew { top: 80px; left: 1580px; width: 440px; }
 }
 
 @media (max-width: 1024px) {
@@ -1045,6 +1230,7 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
   .zone-writing { top: 500px; left: 650px; }
   .zone-apps { top: 1050px; left: 560px; }
   .zone-art { top: 850px; left: 1000px; }
+  .zone-hebrew { top: 60px; left: 1380px; width: 400px; padding-right: 1.25rem; }
 
   .app-thumb {
     width: 108px;
