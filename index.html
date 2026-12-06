@@ -59,7 +59,8 @@
           "name": "Independently published"
         },
         "url": "https://www.amazon.com/Happy-Hebrew-Exploring-characteristics-characters/dp/B0HTWYCXR6/ref=ronileibovitch.com",
-        "description": "Each Hebrew letter illustrated by Roni Leibovitch turns ancient script into a colorful celebration of life. Happy Aleph opens the book.",
+        "image": "https://ronileibovitch.com/images/happy-hebrew-cover.png",
+        "description": "In Kabbalah each Hebrew letter is a symbol with layers of meaning. Its shape and sound invite us to look more closely at the words it helps form and discover more in what we read.",
         "character": {
           "@type": "Person",
           "name": "Happy Aleph",
@@ -80,7 +81,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Rubik:wght@700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles/main.css" />
 </head>
 <body>
@@ -184,20 +185,20 @@
         <section class="zone zone-hebrew" id="zone-hebrew" data-zone="hebrew" aria-labelledby="happy-hebrew-title">
           <div class="zone-marker" aria-hidden="true">07</div>
           <article class="book-card">
-            <div class="book-cover">
-              <p class="book-aleph" lang="he" aria-hidden="true">א</p>
-              <div class="book-cover-copy">
-                <p class="book-kicker async-reveal" data-delay="0">Happy Aleph</p>
-                <h2 class="book-title" id="happy-hebrew-title">Happy Hebrew</h2>
-                <p class="book-subtitle">Exploring the characteristics within your characters</p>
-              </div>
-            </div>
+            <h2 class="book-title" id="happy-hebrew-title">Happy Hebrew</h2>
+            <img
+              class="book-cover-img"
+              src="/images/happy-hebrew-cover.png"
+              alt="Happy Hebrew book cover. Illustrated Hebrew letters Chet and Aleph, filled with color, on a navy field. Exploring the characteristics within your characters. By Roni Leibovitch, author and illustrator."
+              width="1000"
+              height="1000"
+            />
+            <p class="book-blurb async-reveal" data-delay="400">
+              In Kabbalah each Hebrew letter is a symbol with layers of meaning. Its shape and sound invite us to look more closely at the words it helps form and discover more in what we read.
+            </p>
             <p class="book-byline">
               <span class="book-byline-role">Author and illustrator</span>
               <span class="book-byline-name">Roni Leibovitch</span>
-            </p>
-            <p class="book-blurb async-reveal" data-delay="400">
-              Each Hebrew letter is drawn as its own small celebration — vivid, playful, and full of the life inside the character. Happy Aleph opens the book.
             </p>
             <p class="book-meta">Square paperback · ISBN 979-8148099666</p>
             <a
@@ -215,7 +216,13 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            <span class="lab-slip-mark" lang="he" aria-hidden="true">א</span>
+            <img
+              class="lab-slip-bet"
+              src="/images/happy-letter-bet.png"
+              alt="Happy Bet, a colored Hebrew letter"
+              width="1065"
+              height="1343"
+            />
             <span class="lab-slip-kicker">A sheet slipped out</span>
             <span class="lab-slip-title">Happy Hebrew Lab</span>
             <span class="lab-slip-note">Draw on a letter, print it, and color it by hand.</span>

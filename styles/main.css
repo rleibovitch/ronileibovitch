@@ -331,11 +331,11 @@ body.is-dragging {
 
 /* Open canvas to the right of the bio — the book sits where the saunter runs out of zones */
 .zone-hebrew {
-  top: 130px;
-  left: 1780px;
-  width: 500px;
-  padding-right: 2.25rem;
-  padding-bottom: 1rem;
+  top: 90px;
+  left: 1880px;
+  width: 460px;
+  padding-right: 1.75rem;
+  padding-bottom: 0.75rem;
   transform: rotate(1.5deg);
 }
 
@@ -953,55 +953,33 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
   z-index: 1;
 }
 
-.book-cover {
-  display: flex;
-  align-items: flex-end;
-  gap: 0.75rem;
-  margin-bottom: 0.85rem;
-}
-
-.book-aleph {
-  flex: 0 0 auto;
-  font-family: "Rubik", "Arial Hebrew", sans-serif;
-  font-size: 5.25rem;
-  font-weight: 700;
-  line-height: 1;
-  margin: 0;
-  color: var(--navy);
-}
-
-.book-cover-copy {
-  min-width: 0;
-  padding-bottom: 0.2rem;
-}
-
-.book-kicker {
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
 .book-title {
-  font-family: var(--font-display);
-  font-size: 1.85rem;
-  line-height: 0.95;
-  letter-spacing: -0.03em;
-  margin: 0.15rem 0 0.4rem;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
-.book-subtitle {
-  font-size: 0.78rem;
-  line-height: 1.4;
-  margin: 0;
+.book-cover-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid var(--black);
+  margin-bottom: 0.9rem;
 }
 
 .book-byline {
   display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-  margin-bottom: 1rem;
-  padding-top: 0.75rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+  padding-top: 0.7rem;
   border-top: 3px solid var(--navy);
 }
 
@@ -1019,10 +997,9 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
 }
 
 .book-blurb {
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   line-height: 1.55;
   margin-bottom: 0.85rem;
-  max-width: 36ch;
 }
 
 .book-meta {
@@ -1045,7 +1022,7 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
 
 .lab-slip {
   display: block;
-  width: 230px;
+  width: 248px;
   margin: -0.55rem 0 0 auto;
   padding: 0.85rem 0.95rem 1rem;
   background: var(--white);
@@ -1066,12 +1043,11 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
   outline: none;
 }
 
-.lab-slip-mark {
+.lab-slip-bet {
   display: block;
-  font-family: "Rubik", "Arial Hebrew", sans-serif;
-  font-size: 2rem;
-  line-height: 1;
-  margin-bottom: 0.2rem;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.45rem;
 }
 
 .lab-slip-kicker {
@@ -1215,7 +1191,7 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
   .zone-writing { left: 800px; width: 400px; }
   .zone-apps { left: 720px; width: 500px; }
   .zone-art { left: 1200px; width: 360px; }
-  .zone-hebrew { top: 80px; left: 1580px; width: 440px; }
+  .zone-hebrew { top: 60px; left: 1640px; width: 420px; }
 }
 
 @media (max-width: 1024px) {
@@ -1230,7 +1206,7 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
   .zone-writing { top: 500px; left: 650px; }
   .zone-apps { top: 1050px; left: 560px; }
   .zone-art { top: 850px; left: 1000px; }
-  .zone-hebrew { top: 60px; left: 1380px; width: 400px; padding-right: 1.25rem; }
+  .zone-hebrew { top: 40px; left: 1460px; width: 380px; padding-right: 1rem; }
 
   .app-thumb {
     width: 108px;
