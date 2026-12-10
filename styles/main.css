@@ -819,6 +819,14 @@ body.calm-motion .kinetic-title--solo .kinetic-char {
 }
 
 /* ═══ ART SCATTER ═══ */
+.art-practice {
+  position: relative;
+  margin: 2.75rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 40ch;
+}
+
 .art-scatter {
   list-style: none;
   position: relative;
